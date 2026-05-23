@@ -1,3 +1,4 @@
+
 """
 Módulo compartido: construcción y visualización del grafo
 de la red InterConexión S.A.
